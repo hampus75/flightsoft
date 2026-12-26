@@ -1,0 +1,16 @@
+{
+  "version": "1.11.0-alpha.45",
+  "date": "2026-12-26",
+  "boards": {
+    "H7FLIGHT_V2": {
+      "file": "H7FLIGHT_V2.bin",
+      "size": 231156,
+      "sha256": "9b282f44da70f9a68dde41ab395fc1ee20869f9e11ed3212119639164562619c"
+    },
+    "FS_H743_V12": {
+      "file": "FS_H743_V12.bin",
+      "size": 217168,
+      "sha256": "82a0118db174dc2165d7778fadc46cd98d41fbe070cb00f79c888f3c23c47d7c"
+    }
+  }
+}
